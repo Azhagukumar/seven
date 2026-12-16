@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        height: 60px;
+        width: 50%;
+
+    }
+    nav{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 3%;
+    }
+    nav h1{
+        margin-left: 10px;
+    }
+     nav ul{
+        list-style: none;
+        display: flex;
+        margin-left: 250%;
+        gap: 20px;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: black;
+        font-weight:bold;
+        font-size: small;
+    }
+    .intro{
+        background-color:whitesmoke;
+        height: 600px;
+        width: 318%;
+        padding-left: 30%;
+        padding-top: 20%;
+        
+    }
+    .intro h5{
+      color: rgb(151, 149, 146);
+    
+    }
+    .intro h1{
+        color: rgb(8, 31, 165);
+        line-height: 70px;
+        font-size: 45px;
+    }
+    .intro h4{
+     color: blue;
+     line-height: 60px;
+     font-size: 20px;
+    }
+    .intro p{
+        color: cadetblue;
+        line-height: 30px;
+    }
+    .circle{
+        height: 250px;
+        width: 250px;
+        border-radius: 125px;
+        background-color:blue;
+    }
+    button{
+        height: 50px;
+        width:20%;
+        margin-right: 30px;
+        border-radius: 7px;
+        border-color:skyblue; 
+        font-weight: bold;  
+        color: blue; 
+        margin-top: 20px;    
+    }
+    button:hover{
+        background-color: blue;
+        color: white;
+    }
+    .circle{
+        grid-column-start: 2;
+        margin-top: 70%;
+        margin-left: 120%;
+        text-align: center;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+    span{
+        height: 80px;
+        width: 18px;
+        writing-mode: vertical-rl;
+        transform: rotate(180);
+        background: black;
+        color:white;
+        margin-top: 35%;
+        margin-right: 6%;
+    }
+</style>
+<body> 
+    <div class="grid">
+    <div class="ak">
+         <div>
+            <nav>
+                        <h1>Portfolio</h1>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Skills</a></li>
+                    <li><a href="">Projects</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </nav>
+         </div>
+         <div class="intro">
+          <h5>Hi, I'm</h5>
+          <h1>John Doe</h1>
+          <h4>Full Stack Developer & Designer</h4>
+          <p>I create beautiful,functional, and user-centerd digital<br>experiences.</p>
+            <button><a href=""></a>Get In Touch</button>
+            <button><a href=""></a>View My Work</button>
+         </div>
+        </div>
+        <div class="circle">
+            <span>NOLUPH</span>
+            <span>NOLUPH</span>
+        </div>
+        <button><a href=""></a>page 1</button>
+    </div>
+</body>
+</html>

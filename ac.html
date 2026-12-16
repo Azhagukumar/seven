@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: gray;
+    }
+    .main{
+        height: 600px;
+        width: 50%;
+        border-radius: 30px;
+        background-color: white;
+        text-align: center;
+        margin-left: 25%;
+    }
+    button{
+        font-weight: bold;
+        height: 70px;
+        width: 80%;
+        border-radius: 10px;
+        border-color: gray;
+        background-color: white;
+    }
+    button:hover{
+        color:black;
+        border-color: skyblue;
+    }
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding-top: 40px;
+    }
+    h5{
+        color: gray;
+    }
+    p{
+        display: none;
+        color: gray;
+    }
+    input:checked~p{
+        display: block;
+    }
+    button span{
+        margin-right: 170px;
+    }
+</style>
+<body>
+    <div class="main">
+        <h1>Frequently Asked Questions</h1>
+        <h5>Quick answers to help you get the most out of IELTS Revise</h5>
+        <button><span>What payment methods do you accept</span></button><br><br>
+        <button><span>Can I change my plan sfter?</span><input type="checkbox"><p>Yes,you can upgrade or downgrade your plan at any time. Changes take effect immediately.</p></button><br><br>
+        <button><span>Is there a refund policy?</span></button><br><br>
+        <button><span>Is it possible to modify my subscription later?</span></button><br><br>
+        <button><span>What are the options for changing my IELTS test dates?</span></button>
+    </div>
+</body>
+</html>
